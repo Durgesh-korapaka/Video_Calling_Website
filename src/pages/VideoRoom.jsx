@@ -15,7 +15,7 @@ function VideoRoom() {
         sharedLinks: [
           {
             name: 'copy link',
-            url:`http://localhost:5173/room/${roomId}`,
+            url:`https://video-calling-website-theta.vercel.app/room/${roomId}`,
           },
         ],
         scenario: {
